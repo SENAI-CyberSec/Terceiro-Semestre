@@ -206,7 +206,7 @@ docker exec forensics-workstation forensics-health check
 
 ## 📞 Contact
 
-- **Security Issues**: 
+- **Security Issues**: security@your-org.com
 - **PGP Key**: [Link to PGP public key]
 - **Response Time**: Within 48 hours
 
@@ -219,4 +219,4 @@ We thank the following security researchers (with permission):
 ---
 
 **Last Updated**: 2026-02-07  
-**Security Contact**: 
+**Security Contact**: security@your-org.com

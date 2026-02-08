@@ -1,10 +1,10 @@
 
 ╔════════════════════════════════════════════════════════════════════════╗
 ║                                                                        ║
-║           PROFESSIONAL FORENSICS CONTAINER v2.1.0                      ║
+║     🔍 PROFESSIONAL FORENSICS CONTAINER v2.1.0 🔍                     ║
 ║                                                                        ║
-║          Post-Quantum Secured | NIST Compliant | OSINT Ready           ║
-║       Immutable Audit Trail | Modular Architecture | 14 Modules        ║
+║          Post-Quantum Secured | NIST Compliant | OSINT Ready          ║
+║       Immutable Audit Trail | Modular Architecture | 14 Modules       ║
 ║                                                                        ║
 ╚════════════════════════════════════════════════════════════════════════╝
 
